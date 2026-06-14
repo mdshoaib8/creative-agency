@@ -13,4 +13,4 @@
 * Fully responsive layout.
 * Sections for services, portfolio, team, and blog. 
 
-## Author This website was developed by a Junior Front-End Developer as their first project.
+## Author This website was developed by a Junior Front-End Developer as his first project.
