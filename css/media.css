@@ -1,0 +1,267 @@
+/*================  XS Device  ==================*/
+@media(max-width:575.98px){
+.navbar-toggler:focus {
+    box-shadow:none;
+}
+.navbar {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.navbar-toggler{
+    font-size: 30px;
+    color: #5956E8;
+}
+.navbar-nav {
+    background-color: #bee2ff;
+    text-align: center;
+    padding: 15px 0;
+    border-radius: 20px;
+}
+.navbar-brand img {
+    width: 80px;
+}
+#banner {
+    padding: 30px 0;
+}
+.banner-left h1 {
+    font-size: 40px;
+    line-height: 50px;
+}
+.banner-left p {
+    padding-right: 0;
+}
+.banner-right {
+    padding-top: 50px;
+}
+#service {
+    padding: 30px 0;
+}
+.service-item {
+    padding: 10px 12px;
+}
+.head h2 {
+    font-size: 36px;
+}
+#portfolio {
+    padding-bottom: 50px;
+}
+.team-item {
+    margin-bottom: 20px;
+}
+#team {
+    padding-bottom: 50px;
+}
+#feedback .head p {
+    padding-right: 0px !important;
+}
+.feed-item p {
+    padding-right: 0px;
+}
+.feed-item {
+    padding: 20px;
+}
+#feedback {
+    padding-bottom: 50px;
+}
+.txt h3 {
+    padding-right: 0px;
+}
+#blog {
+    padding-bottom: 30px;
+}
+footer {
+    padding: 50px 0;
+}
+footer p {
+    padding-right: 0px;
+}
+.footer-item2{
+    margin-top: 30px;
+}
+
+}
+
+
+/*================  SM Device  ==================*/
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+.navbar-toggler:focus {
+    box-shadow:none;
+}
+.navbar {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.navbar-toggler{
+    font-size: 30px;
+    color: #5956E8;
+}
+.navbar-nav {
+    background-color: #bee2ff;
+    text-align: center;
+    padding: 15px 0;
+    border-radius: 20px;
+}
+.navbar-brand img {
+    width: 80px;
+}
+#banner {
+    padding: 30px 0;
+}
+.banner-left h1 {
+    font-size: 40px;
+    line-height: 50px;
+}
+.banner-left p {
+    padding-right: 0;
+}
+.banner-right {
+    padding-top: 50px;
+}
+#service {
+    padding: 30px 0;
+}
+.service-item {
+    padding: 10px 12px;
+}
+.head h2 {
+    font-size: 36px;
+}
+#portfolio {
+    padding-bottom: 50px;
+}
+#feedback {
+    padding-bottom: 50px;
+}
+.feed-item p {
+    padding-right: 0px;
+}
+.feed-item {
+    padding: 20px;
+}
+footer {
+    padding: 50px 0;
+}
+footer p {
+    padding-right: 0px;
+}
+.footer-item2{
+    margin-top: 30px;
+}
+
+
+}
+
+
+/*================  Medium Device  ==================*/
+@media(min-width:768px) and (max-width:991.98px){
+.navbar-brand img {
+    width: 80px;
+}
+.navbar {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.navbar-nav .nav-link {
+    font-size: 16px;
+    padding: 15px !important;
+}
+.contact_btn a {
+    font-size: 15px;
+    padding: 10px 12px;
+}
+.navbar-nav {
+    margin-bottom: 0px!important;
+}
+#banner {
+    padding: 50px 0;
+}
+.banner-right img {
+    width:200px;
+}
+
+.service-item {
+    padding: 15px 15px;
+}
+.service-item .icon {
+    width: 60px;
+    height: 60px;
+    line-height: 50px;
+}
+p {
+    margin-bottom: 0rem;
+}
+#service {
+    padding: 50px 0;
+}
+.port-overlay h3 {
+    font-size: 16px;
+    line-height: 0px;
+}
+.port-overlay a {
+    font-size: 14px;
+    line-height: 0px;
+}
+.team-overlay h3 {
+    font-size: 16px;
+}
+.team-overlay p {
+    font-size: 14px;
+}
+#team {
+    padding-bottom: 60px;
+}
+.feed-item {
+    padding: 15px;
+}
+.feed-item p {
+    font-size: 15px;
+    padding-right: 0px;
+    padding-top: 10px;
+}
+.left h3 {
+    font-size: 16px;
+}
+.left h4 {
+    font-size: 14px;
+}
+#feedback {
+    padding-bottom: 60px;
+}
+.blog-item {
+    padding: 12px;
+}
+.txt h3 {
+    font-size: 18px;
+    padding-right: 0px;
+}
+.txt {
+    padding: 0 0px;
+}
+.txt p {
+    font-size: 14px;
+    padding-right: 0px;
+}
+.footer-item2{
+    margin-top: 30px;
+}
+footer {
+    padding: 50px 0;
+}
+
+
+
+
+}
+
+
+
+/*================  Large Device  ==================*/
+@media(min-width:992px) and (max-width:1199.98px) {
+    /* shomoy diye korle aro shundor ar perfect kora jabe*/
+}
+
+
+
+/*================  XS Device  ==================*/
+/*================  XS Device  ==================*/
