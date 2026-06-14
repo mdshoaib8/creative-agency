@@ -8,6 +8,9 @@
 * `css/style.css` - Contains the main styling and layout for the site.
 * `css/media.css` - Handles all media queries for responsiveness on different devices. 
 
-## Features * Clean, modern design. * Fully responsive layout. * Sections for services, portfolio, team, and blog. 
+## Features 
+* Clean, modern design.
+* Fully responsive layout.
+* Sections for services, portfolio, team, and blog. 
 
 ## Author This website was developed by a Junior Front-End Developer as their first project.
